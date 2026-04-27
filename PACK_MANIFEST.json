@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-lowg",
+    "title": "PF2e Source: Lost Omens: World Guide",
+    "description": "PF2e content pack for source Lost Omens: World Guide.",
+    "sources": [
+      "lowg"
+    ]
+  },
+  "counts": {
+    "resource_instances": 153,
+    "source_instances": 1
+  }
+}

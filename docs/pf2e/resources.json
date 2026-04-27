@@ -1,0 +1,928 @@
+{
+  "resources": [
+    {
+      "id": "secular_medic__lowg_",
+      "name": "Secular Medic",
+      "path": "resources/background_secular_medic_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "shoanti_name_bearer__lowg_",
+      "name": "Shoanti Name-bearer",
+      "path": "resources/background_shoanti_name_bearer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "molthuni_mercenary__lowg_",
+      "name": "Molthuni Mercenary",
+      "path": "resources/background_molthuni_mercenary_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "magic_warrior_aspect__lowg_",
+      "name": "Magic Warrior Aspect",
+      "path": "resources/spell_magic_warrior_aspect_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "hermean_expatriate__lowg_",
+      "name": "Hermean Expatriate",
+      "path": "resources/background_hermean_expatriate_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "nirmathi_guerrilla__lowg_",
+      "name": "Nirmathi Guerrilla",
+      "path": "resources/background_nirmathi_guerrilla_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "atteran_rancher__lowg_",
+      "name": "Atteran Rancher",
+      "path": "resources/background_atteran_rancher_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "ustalavic_academic__lowg_",
+      "name": "Ustalavic Academic",
+      "path": "resources/background_ustalavic_academic_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "unbreaking_wave_advance__lowg_",
+      "name": "Unbreaking Wave Advance",
+      "path": "resources/spell_unbreaking_wave_advance_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "bellflower_agent__lowg_",
+      "name": "Bellflower Agent",
+      "path": "resources/background_bellflower_agent_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "kalistrade_follower__lowg_",
+      "name": "Kalistrade Follower",
+      "path": "resources/background_kalistrade_follower_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "bekyar_restorer__lowg_",
+      "name": "Bekyar Restorer",
+      "path": "resources/background_bekyar_restorer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_magic_warrior_dedication__lowg_",
+      "name": "Magic Warrior Dedication",
+      "path": "resources/feat_magic_warrior_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_godless_healing__lowg_",
+      "name": "Godless Healing",
+      "path": "resources/feat_godless_healing_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mantis_form__lowg_",
+      "name": "Mantis Form",
+      "path": "resources/spell_mantis_form_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_ardent_armiger__lowg_",
+      "name": "Ardent Armiger",
+      "path": "resources/feat_ardent_armiger_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_mortification__lowg_",
+      "name": "Mortification",
+      "path": "resources/feat_mortification_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_living_monolith_dedication__lowg_",
+      "name": "Living Monolith Dedication",
+      "path": "resources/feat_living_monolith_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "pathfinder_agent__lowg_",
+      "name": "Pathfinder Agent",
+      "path": "resources/archetype_pathfinder_agent_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "pathfinder_hopeful__lowg_",
+      "name": "Pathfinder Hopeful",
+      "path": "resources/background_pathfinder_hopeful_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "oenopion_ooze_tender__lowg_",
+      "name": "Oenopion Ooze-tender",
+      "path": "resources/background_oenopion_ooze_tender_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "senghor_sailor__lowg_",
+      "name": "Senghor Sailor",
+      "path": "resources/background_senghor_sailor_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "aldori_duelist__lowg_",
+      "name": "Aldori Duelist",
+      "path": "resources/archetype_aldori_duelist_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "thrune_loyalist__lowg_",
+      "name": "Thrune Loyalist",
+      "path": "resources/background_thrune_loyalist_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "aspiring_river_monarch__lowg_",
+      "name": "Aspiring River Monarch",
+      "path": "resources/background_aspiring_river_monarch_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_armiger_s_mobility__lowg_",
+      "name": "Armiger's Mobility",
+      "path": "resources/feat_armiger_s_mobility_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unblinking_flame_revelation__lowg_",
+      "name": "Unblinking Flame Revelation",
+      "path": "resources/spell_unblinking_flame_revelation_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "kyonin_emissary__lowg_",
+      "name": "Kyonin Emissary",
+      "path": "resources/background_kyonin_emissary_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "thuvian_unifier__lowg_",
+      "name": "Thuvian Unifier",
+      "path": "resources/background_thuvian_unifier_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "sarkorian_reclaimer__lowg_",
+      "name": "Sarkorian Reclaimer",
+      "path": "resources/background_sarkorian_reclaimer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "mantis_scion__lowg_",
+      "name": "Mantis Scion",
+      "path": "resources/background_mantis_scion_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "belkzen_slayer__lowg_",
+      "name": "Belkzen Slayer",
+      "path": "resources/background_belkzen_slayer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "final_blade_survivor__lowg_",
+      "name": "Final Blade Survivor",
+      "path": "resources/background_final_blade_survivor_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "mana_wastes_refugee__lowg_",
+      "name": "Mana Wastes Refugee",
+      "path": "resources/background_mana_wastes_refugee_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_red_mantis_assassin_dedication__lowg_",
+      "name": "Red Mantis Assassin Dedication",
+      "path": "resources/feat_red_mantis_assassin_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bright_lion__lowg_",
+      "name": "Bright Lion",
+      "path": "resources/background_bright_lion_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "osirionologist__lowg_",
+      "name": "Osirionologist",
+      "path": "resources/background_osirionologist_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "trade_consortium_underling__lowg_",
+      "name": "Trade Consortium Underling",
+      "path": "resources/background_trade_consortium_underling_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "issian_partisan__lowg_",
+      "name": "Issian Partisan",
+      "path": "resources/background_issian_partisan_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "lastwall_sentry__lowg_",
+      "name": "Lastwall Sentry",
+      "path": "resources/archetype_lastwall_sentry_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_spell_runes__lowg_",
+      "name": "Spell Runes",
+      "path": "resources/feat_spell_runes_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "nexian_mystic__lowg_",
+      "name": "Nexian Mystic",
+      "path": "resources/background_nexian_mystic_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_mantis_form__lowg_",
+      "name": "Mantis Form",
+      "path": "resources/feat_mantis_form_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_duelist_s_edge__lowg_",
+      "name": "Duelist's Edge",
+      "path": "resources/feat_duelist_s_edge_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "student_of_perfection__lowg_",
+      "name": "Student of Perfection",
+      "path": "resources/archetype_student_of_perfection_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "shory_seeker__lowg_",
+      "name": "Shory Seeker",
+      "path": "resources/background_shory_seeker_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_magic_warrior_transformation__lowg_",
+      "name": "Magic Warrior Transformation",
+      "path": "resources/feat_magic_warrior_transformation_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "press_ganged__lowg_",
+      "name": "Press-ganged",
+      "path": "resources/background_press_ganged_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_crowd_mastery__lowg_",
+      "name": "Crowd Mastery",
+      "path": "resources/feat_crowd_mastery_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "geb_crusader__lowg_",
+      "name": "Geb Crusader",
+      "path": "resources/background_geb_crusader_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_expeditious_advance__lowg_",
+      "name": "Expeditious Advance",
+      "path": "resources/feat_expeditious_advance_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "magaambya_academic__lowg_",
+      "name": "Magaambya Academic",
+      "path": "resources/background_magaambya_academic_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "chelish_rebel__lowg_",
+      "name": "Chelish Rebel",
+      "path": "resources/background_chelish_rebel_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "sarkorian_survivor__lowg_",
+      "name": "Sarkorian Survivor",
+      "path": "resources/background_sarkorian_survivor_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "varisian_wanderer__lowg_",
+      "name": "Varisian Wanderer",
+      "path": "resources/background_varisian_wanderer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "onyx_trader__lowg_",
+      "name": "Onyx Trader",
+      "path": "resources/background_onyx_trader_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_lion_blade_dedication__lowg_",
+      "name": "Lion Blade Dedication",
+      "path": "resources/feat_lion_blade_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "sodden_scavenger__lowg_",
+      "name": "Sodden Scavenger",
+      "path": "resources/background_sodden_scavenger_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_advanced_red_mantis_magic__lowg_",
+      "name": "Advanced Red Mantis Magic",
+      "path": "resources/feat_advanced_red_mantis_magic_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "goblinblood_orphan__lowg_",
+      "name": "Goblinblood Orphan",
+      "path": "resources/background_goblinblood_orphan_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "shadow_haunted__lowg_",
+      "name": "Shadow Haunted",
+      "path": "resources/background_shadow_haunted_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "freed_slave_of_absalom__lowg_",
+      "name": "Freed Slave of Absalom",
+      "path": "resources/background_freed_slave_of_absalom_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_spy_s_countermeasures__lowg_",
+      "name": "Spy's Countermeasures",
+      "path": "resources/feat_spy_s_countermeasures_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "desert_tracker__lowg_",
+      "name": "Desert Tracker",
+      "path": "resources/background_desert_tracker_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "final_blade__lowg_",
+      "name": "Final Blade",
+      "path": "resources/item_final_blade_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:34.222717+00:00"
+    },
+    {
+      "id": "feat_wayfinder_resonance_tinkerer__lowg_",
+      "name": "Wayfinder Resonance Tinkerer",
+      "path": "resources/feat_wayfinder_resonance_tinkerer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_grave_sense__lowg_",
+      "name": "Grave Sense",
+      "path": "resources/feat_grave_sense_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "unfolding_wind_rush__lowg_",
+      "name": "Unfolding Wind Rush",
+      "path": "resources/spell_unfolding_wind_rush_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "storm_survivor__lowg_",
+      "name": "Storm Survivor",
+      "path": "resources/background_storm_survivor_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "black_market_smuggler__lowg_",
+      "name": "Black Market Smuggler",
+      "path": "resources/background_black_market_smuggler_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "inlander__lowg_",
+      "name": "Inlander",
+      "path": "resources/background_inlander_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_aldori_duelist_dedication__lowg_",
+      "name": "Aldori Duelist Dedication",
+      "path": "resources/feat_aldori_duelist_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "winters_child__lowg_",
+      "name": "Winter's Child",
+      "path": "resources/background_winter_s_child_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "living_monolith__lowg_",
+      "name": "Living Monolith",
+      "path": "resources/archetype_living_monolith_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "scholar_of_the_ancients__lowg_",
+      "name": "Scholar of the Ancients",
+      "path": "resources/background_scholar_of_the_ancients_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "rostland_partisan__lowg_",
+      "name": "Rostland Partisan",
+      "path": "resources/background_rostland_partisan_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_lost_in_the_crowd__lowg_",
+      "name": "Lost in the Crowd",
+      "path": "resources/feat_lost_in_the_crowd_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "wildwood_local__lowg_",
+      "name": "Wildwood Local",
+      "path": "resources/background_wildwood_local_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_fortified_flesh__lowg_",
+      "name": "Fortified Flesh",
+      "path": "resources/feat_fortified_flesh_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vidrian_reformer__lowg_",
+      "name": "Vidrian Reformer",
+      "path": "resources/background_vidrian_reformer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "menagerie_dung_sweeper__lowg_",
+      "name": "Menagerie Dung Sweeper",
+      "path": "resources/background_menagerie_dung_sweeper_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "wonder_taster__lowg_",
+      "name": "Wonder Taster",
+      "path": "resources/background_wonder_taster_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "grand_council_bureaucrat__lowg_",
+      "name": "Grand Council Bureaucrat",
+      "path": "resources/background_grand_council_bureaucrat_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "child_of_the_puddles__lowg_",
+      "name": "Child of the Puddles",
+      "path": "resources/background_child_of_the_puddles_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_basic_red_mantis_magic__lowg_",
+      "name": "Basic Red Mantis Magic",
+      "path": "resources/feat_basic_red_mantis_magic_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_lastwall_sentry_dedication__lowg_",
+      "name": "Lastwall Sentry Dedication",
+      "path": "resources/feat_lastwall_sentry_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thassilonian_traveler__lowg_",
+      "name": "Thassilonian Traveler",
+      "path": "resources/background_thassilonian_traveler_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_student_of_perfection_dedication__lowg_",
+      "name": "Student of Perfection Dedication",
+      "path": "resources/feat_student_of_perfection_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lion_blade__lowg_",
+      "name": "Lion Blade",
+      "path": "resources/archetype_lion_blade_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "taldan_schemer__lowg_",
+      "name": "Taldan Schemer",
+      "path": "resources/background_taldan_schemer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_living_rune__lowg_",
+      "name": "Living Rune",
+      "path": "resources/feat_living_rune_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_diabolic_certitude__lowg_",
+      "name": "Diabolic Certitude",
+      "path": "resources/feat_diabolic_certitude_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "lowg",
+      "name": "source_lowg",
+      "path": "resources/source_source_lowg.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "ulfen_raider__lowg_",
+      "name": "Ulfen Raider",
+      "path": "resources/background_ulfen_raider_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "perfection_seeker__lowg_",
+      "name": "Perfection Seeker",
+      "path": "resources/background_perfection_seeker_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_unnerving_prowess__lowg_",
+      "name": "Unnerving Prowess",
+      "path": "resources/feat_unnerving_prowess_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hellknight_armiger__lowg_",
+      "name": "Hellknight Armiger",
+      "path": "resources/archetype_hellknight_armiger_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_eye_of_the_arclords__lowg_",
+      "name": "Eye of the Arclords",
+      "path": "resources/feat_eye_of_the_arclords_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "aspiring_free_captain__lowg_",
+      "name": "Aspiring Free Captain",
+      "path": "resources/background_aspiring_free_captain_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_judgment_of_the_monolith__lowg_",
+      "name": "Judgment of the Monolith",
+      "path": "resources/feat_judgment_of_the_monolith_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "purveyor_of_the_bizarre__lowg_",
+      "name": "Purveyor of the Bizarre",
+      "path": "resources/background_purveyor_of_the_bizarre_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "rivethun_adherent__lowg_",
+      "name": "Rivethun Adherent",
+      "path": "resources/background_rivethun_adherent_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "jellyfish_lamp__lowg_",
+      "name": "Jellyfish Lamp",
+      "path": "resources/item_jellyfish_lamp_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:34.223255+00:00"
+    },
+    {
+      "id": "feat_warding_rune__lowg_",
+      "name": "Warding Rune",
+      "path": "resources/feat_warding_rune_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_eye_of_ozem__lowg_",
+      "name": "Eye of Ozem",
+      "path": "resources/feat_eye_of_ozem_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_ka_stone_ritual__lowg_",
+      "name": "Ka Stone Ritual",
+      "path": "resources/feat_ka_stone_ritual_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "archaic_wayfinder__lowg_",
+      "name": "Archaic Wayfinder",
+      "path": "resources/item_archaic_wayfinder_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:34.222205+00:00"
+    },
+    {
+      "id": "feat_crimson_shroud__lowg_",
+      "name": "Crimson Shroud",
+      "path": "resources/feat_crimson_shroud_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mammoth_speaker__lowg_",
+      "name": "Mammoth Speaker",
+      "path": "resources/background_mammoth_speaker_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "snowball__lowg_",
+      "name": "Snowball",
+      "path": "resources/spell_snowball_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "whispering_way_scion__lowg_",
+      "name": "Whispering Way Scion",
+      "path": "resources/background_whispering_way_scion_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "aldori_dueling_sword__lowg_",
+      "name": "Aldori Dueling Sword",
+      "path": "resources/weapon_aldori_dueling_sword_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "witch_wary__lowg_",
+      "name": "Witch Wary",
+      "path": "resources/background_witch_wary_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "sun_orchid_elixir__lowg_",
+      "name": "Sun Orchid Elixir",
+      "path": "resources/item_sun_orchid_elixir_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:34.223563+00:00"
+    },
+    {
+      "id": "cursed_family__lowg_",
+      "name": "Cursed Family",
+      "path": "resources/background_cursed_family_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "child_of_westcrown__lowg_",
+      "name": "Child of Westcrown",
+      "path": "resources/background_child_of_westcrown_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "merabite_prodigy__lowg_",
+      "name": "Merabite Prodigy",
+      "path": "resources/background_merabite_prodigy_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "lumber_consortium_laborer__lowg_",
+      "name": "Lumber Consortium Laborer",
+      "path": "resources/background_lumber_consortium_laborer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_greater_spell_runes__lowg_",
+      "name": "Greater Spell Runes",
+      "path": "resources/feat_greater_spell_runes_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "swim_fins__lowg_",
+      "name": "Swim Fins",
+      "path": "resources/item_swim_fins_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:34.223854+00:00"
+    },
+    {
+      "id": "lastwall_survivor__lowg_",
+      "name": "Lastwall Survivor",
+      "path": "resources/background_lastwall_survivor_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "diobel_pearl_diver__lowg_",
+      "name": "Diobel Pearl Diver",
+      "path": "resources/background_diobel_pearl_diver_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "untwisting_iron_buffer__lowg_",
+      "name": "Untwisting Iron Buffer",
+      "path": "resources/spell_untwisting_iron_buffer_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_hellknight_armiger_dedication__lowg_",
+      "name": "Hellknight Armiger Dedication",
+      "path": "resources/feat_hellknight_armiger_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_attunement_to_stone__lowg_",
+      "name": "Attunement to Stone",
+      "path": "resources/feat_attunement_to_stone_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_flicker__lowg_",
+      "name": "Flicker",
+      "path": "resources/feat_flicker_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_pathfinder_agent_dedication__lowg_",
+      "name": "Pathfinder Agent Dedication",
+      "path": "resources/feat_pathfinder_agent_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "perfect_strike__lowg_",
+      "name": "Perfect Strike",
+      "path": "resources/spell_perfect_strike_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "quick__lowg_",
+      "name": "Quick",
+      "path": "resources/background_quick_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "golden_legion_epaulet__lowg_",
+      "name": "Golden Legion Epaulet",
+      "path": "resources/item_golden_legion_epaulet_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:34.223045+00:00"
+    },
+    {
+      "id": "magic_warrior_transformation__lowg_",
+      "name": "Magic Warrior Transformation",
+      "path": "resources/spell_magic_warrior_transformation_lowg.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_nameless_anonymity__lowg_",
+      "name": "Nameless Anonymity",
+      "path": "resources/feat_nameless_anonymity_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_perfect_ki_adept__lowg_",
+      "name": "Perfect Ki Adept",
+      "path": "resources/feat_perfect_ki_adept_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_necromantic_tenacity__lowg_",
+      "name": "Necromantic Tenacity",
+      "path": "resources/feat_necromantic_tenacity_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_perfect_strike__lowg_",
+      "name": "Perfect Strike",
+      "path": "resources/feat_perfect_strike_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_aldori_riposte__lowg_",
+      "name": "Aldori Riposte",
+      "path": "resources/feat_aldori_riposte_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stone_blood__lowg_",
+      "name": "Stone Blood",
+      "path": "resources/feat_stone_blood_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_runescarred_dedication__lowg_",
+      "name": "Runescarred Dedication",
+      "path": "resources/feat_runescarred_dedication_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_thorough_reports__lowg_",
+      "name": "Thorough Reports",
+      "path": "resources/feat_thorough_reports_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_saving_slash__lowg_",
+      "name": "Saving Slash",
+      "path": "resources/feat_saving_slash_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "magic_warrior__lowg_",
+      "name": "Magic Warrior",
+      "path": "resources/archetype_magic_warrior_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "feat_careful_explorer__lowg_",
+      "name": "Careful Explorer",
+      "path": "resources/feat_careful_explorer_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_magic_warrior_aspect__lowg_",
+      "name": "Magic Warrior Aspect",
+      "path": "resources/feat_magic_warrior_aspect_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_lastwall_warden__lowg_",
+      "name": "Lastwall Warden",
+      "path": "resources/feat_lastwall_warden_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "undersea_enthusiast__lowg_",
+      "name": "Undersea Enthusiast",
+      "path": "resources/background_undersea_enthusiast_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_aldori_parry__lowg_",
+      "name": "Aldori Parry",
+      "path": "resources/feat_aldori_parry_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_necromantic_resistance__lowg_",
+      "name": "Necromantic Resistance",
+      "path": "resources/feat_necromantic_resistance_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_stone_communion__lowg_",
+      "name": "Stone Communion",
+      "path": "resources/feat_stone_communion_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "blessed_tattoo__lowg_",
+      "name": "Blessed Tattoo",
+      "path": "resources/item_blessed_tattoo_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:34.222386+00:00"
+    },
+    {
+      "id": "runescarred__lowg_",
+      "name": "Runescarred",
+      "path": "resources/archetype_runescarred_lowg.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "bonuwat_wavetouched__lowg_",
+      "name": "Bonuwat Wavetouched",
+      "path": "resources/background_bonuwat_wavetouched_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "razmiran_faithful__lowg_",
+      "name": "Razmiran Faithful",
+      "path": "resources/background_razmiran_faithful_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "alkenstar_tinker__lowg_",
+      "name": "Alkenstar Tinker",
+      "path": "resources/background_alkenstar_tinker_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_deft_cooperation__lowg_",
+      "name": "Deft Cooperation",
+      "path": "resources/feat_deft_cooperation_lowg.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}
